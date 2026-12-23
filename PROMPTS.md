@@ -21,3 +21,14 @@ Main prompts:
 - I recorded two sessions with Playwright codegen (`ui-automation/recordings/`). I also found that the checkout form accepts a space in all three fields.
 - AI built the framework around the recordings: page objects, fixtures, test data, settings, checks and README. It reused some page objects, settings and tests from the earlier Python draft.
 - AI also added the tests that were not in the recordings: most rejected logins, logout, cart reload and totals.
+
+## Part 3: performance testing
+
+1. "build part 3 using jmeter with restful-booker, 10 users max. lets plan it first step by step and then execute it."
+
+   AI asked two questions. I chose a new plan from scratch, and for AI to do the runs and the push. I then approved its written plan.
+
+### Who did what
+
+- I chose the tool, the site and the user limit, and approved the plan.
+- AI wrote the test plan, settings, test data, `run.ps1` and README, and ran the tests.

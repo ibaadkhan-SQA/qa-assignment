@@ -1,0 +1,21 @@
+firstname,lastname,price,new_price,deposit_paid,checkin,checkout,needs
+Omar,Siddiqui,80,105,false,2027-03-01,2027-03-02,Breakfast
+Hina,Aslam,95,120,true,2027-03-04,2027-03-06,Parking
+Peter,Novak,110,135,false,2027-03-07,2027-03-10,Late checkout
+Laura,Costa,125,150,true,2027-03-10,2027-03-14,Extra bed
+Bilal,Ahmad,140,165,false,2027-03-13,2027-03-18,None
+Nadia,Hussain,155,180,true,2027-03-16,2027-03-22,Breakfast
+Tom,Fischer,170,195,false,2027-03-19,2027-03-20,Parking
+Julia,Rossi,185,210,true,2027-03-22,2027-03-24,Late checkout
+Hamza,Tariq,200,225,false,2027-03-25,2027-03-28,Extra bed
+Zara,Iqbal,215,240,true,2027-03-28,2027-04-01,None
+Erik,Larsen,230,255,false,2027-03-31,2027-04-05,Breakfast
+Clara,Dubois,245,270,true,2027-04-03,2027-04-09,Parking
+Usman,Shah,260,285,false,2027-04-06,2027-04-07,Late checkout
+Mariam,Yousaf,275,300,true,2027-04-09,2027-04-11,Extra bed
+Adam,Kowalski,290,315,false,2027-04-12,2027-04-15,None
+Ines,Moreau,305,330,true,2027-04-15,2027-04-19,Breakfast
+Kamran,Javed,320,345,false,2027-04-18,2027-04-23,Parking
+Sana,Mirza,335,360,true,2027-04-21,2027-04-27,Late checkout
+Oliver,Grant,350,375,false,2027-04-24,2027-04-25,Extra bed
+Elena,Petrova,365,390,true,2027-04-27,2027-04-29,None
